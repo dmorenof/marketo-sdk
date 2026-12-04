@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs;
  *
  * A version/state of the asset (e.g. draft or approved).
  */
-final class AssociatedStateDTO extends \Dmorenof\SdkRuntime\DTO
+final class AssociatedStateDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $contentId;
     public string $externalId;

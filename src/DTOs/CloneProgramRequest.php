@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class CloneProgramRequest extends \Dmorenof\SdkRuntime\DTO
+final class CloneProgramRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'folder',

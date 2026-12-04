@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class DateRange extends \Dmorenof\SdkRuntime\DTO
+final class DateRange extends \SDKGenerator\Runtime\DTO
 {
     /**
      * End of date range filter (ISO 8601-format)

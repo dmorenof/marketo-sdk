@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\FlowStepChoice;
 /**
  * Condition describing when a flow step choice applies
  */
-final class Rule extends \Dmorenof\SdkRuntime\DTO
+final class Rule extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'ruleTypeId' => [

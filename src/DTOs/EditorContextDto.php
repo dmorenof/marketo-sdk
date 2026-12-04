@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * EditorContextDto
  */
-final class EditorContextDto extends \Dmorenof\SdkRuntime\DTO
+final class EditorContextDto extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\EditorContextDto\DynamicContentDTO $dynamicContent;
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\File;
 
-final class Folder extends \Dmorenof\SdkRuntime\DTO
+final class Folder extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

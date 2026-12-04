@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Smart;
 
-final class ListRuleType extends \Dmorenof\SdkRuntime\DTO
+final class ListRuleType extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
@@ -41,7 +41,7 @@ final class ListRuleType extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'constraints' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->constraints = new \MarketoSDK\Collections\Smart\CampaignFlowStepActionType\ConstraintsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\RuleConstraint::class)) : parent::assignMember($name, $value),
+            'constraints' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->constraints = new \MarketoSDK\Collections\Smart\CampaignFlowStepActionType\ConstraintsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\RuleConstraint::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\Smart\ListRuleType\TypeEnum::from($value) : parent::assignMember($name, $value),

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\NamedAccountList\ById;
 
-final class NamedAccountsJson extends \Dmorenof\SdkRuntime\DTO
+final class NamedAccountsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

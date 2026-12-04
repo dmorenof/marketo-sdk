@@ -28,7 +28,7 @@ final class FilterResult extends \MarketoSDK\DTOs\PageDetailsDTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \MarketoSDK\Collections\Fragment\FilterResult\ItemsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Fragment\ContentDTO::class)) : parent::assignMember($name, $value),
+            'items' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->items = new \MarketoSDK\Collections\Fragment\FilterResult\ItemsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Fragment\ContentDTO::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

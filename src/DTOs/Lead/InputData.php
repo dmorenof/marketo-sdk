@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Lead;
 /**
  * Lead record containing only lead id
  */
-final class InputData extends \Dmorenof\SdkRuntime\DTO
+final class InputData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

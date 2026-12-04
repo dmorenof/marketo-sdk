@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule;
 
-final class RuleIdJson extends \Dmorenof\SdkRuntime\DTO
+final class RuleIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Email;
 /**
  * EmailSettingsResponseDTO
  */
-final class SettingsResponseDTO extends \Dmorenof\SdkRuntime\DTO
+final class SettingsResponseDTO extends \SDKGenerator\Runtime\DTO
 {
     public bool $disableOpenTracking;
     public bool $enableUrlTracking;

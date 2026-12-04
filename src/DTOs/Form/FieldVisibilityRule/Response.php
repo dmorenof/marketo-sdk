@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Form\FieldVisibilityRule;
 
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public string $ruleType;
     public \MarketoSDK\Collections\Form\FieldVisibilityRule\Response\RulesCollection $rules;
@@ -13,7 +13,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'ruleType' => is_string($value) ? $this->ruleType = $value : parent::assignMember($name, $value),
-            'rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rules = new \MarketoSDK\Collections\Form\FieldVisibilityRule\Response\RulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Form\VisibilityRuleDTO::class)) : parent::assignMember($name, $value),
+            'rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rules = new \MarketoSDK\Collections\Form\FieldVisibilityRule\Response\RulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\VisibilityRuleDTO::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

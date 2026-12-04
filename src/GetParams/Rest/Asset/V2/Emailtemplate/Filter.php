@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V2\Emailtemplate;
 
-final class Filter extends \Dmorenof\SdkRuntime\DTO
+final class Filter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'xAppType',

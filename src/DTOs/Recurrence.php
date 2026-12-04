@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class Recurrence extends \Dmorenof\SdkRuntime\DTO
+final class Recurrence extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dayOfMonth',

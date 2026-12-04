@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Update\Program;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Channel of the program. The channel must be valid for the program's type. Updating the channel keeps Program Settings Channel and the Channel tag in sync. If a Channel tag is also passed in tags, the channel value takes precedence. The update is rejected with error code 1173 if a child campaign uses a Change Program Status flow step.
@@ -43,13 +43,13 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
-            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\Create\Program\Request\CostsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\CostRequest::class)) : parent::assignMember($name, $value),
+            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\Create\Program\Request\CostsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CostRequest::class)) : parent::assignMember($name, $value),
             'costsDestructiveUpdate' => is_bool($value) ? $this->costsDestructiveUpdate = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'endDate' => is_string($value) ? $this->endDate = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'startDate' => is_string($value) ? $this->startDate = $value : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\Create\Program\Request\TagsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Tag\Request::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\Create\Program\Request\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tag\Request::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

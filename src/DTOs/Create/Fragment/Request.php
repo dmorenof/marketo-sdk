@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs\Create\Fragment;
  *
  * Request body for creating a fragment. appData must include at least one of: folderId or workspaceId. settings must include fragmentType and supportedChannels.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'appData',

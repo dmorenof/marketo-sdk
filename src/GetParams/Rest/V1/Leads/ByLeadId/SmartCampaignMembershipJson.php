@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Leads\ByLeadId;
 
-final class SmartCampaignMembershipJson extends \Dmorenof\SdkRuntime\DTO
+final class SmartCampaignMembershipJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

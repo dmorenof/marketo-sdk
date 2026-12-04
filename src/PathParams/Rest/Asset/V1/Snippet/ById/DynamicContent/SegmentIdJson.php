@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Snippet\ById\DynamicContent;
 
-final class SegmentIdJson extends \Dmorenof\SdkRuntime\DTO
+final class SegmentIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

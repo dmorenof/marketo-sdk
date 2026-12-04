@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ObjectField extends \Dmorenof\SdkRuntime\DTO
+final class ObjectField extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'length' => [

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Fragment;
 /**
  * FragmentSettingsDTO
  */
-final class SettingsDTO extends \Dmorenof\SdkRuntime\DTO
+final class SettingsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fragmentType',

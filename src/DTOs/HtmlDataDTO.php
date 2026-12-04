@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * HtmlDataDTO
  */
-final class HtmlDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class HtmlDataDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $body;
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ChangeLeadProgramStatusRequest extends \Dmorenof\SdkRuntime\DTO
+final class ChangeLeadProgramStatusRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',
@@ -23,7 +23,7 @@ final class ChangeLeadProgramStatusRequest extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\ChangeLeadProgramStatusRequest\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\LookupInputData::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\ChangeLeadProgramStatusRequest\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead\LookupInputData::class)) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

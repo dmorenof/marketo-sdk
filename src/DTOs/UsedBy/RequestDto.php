@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\UsedBy;
 /**
  * UsedByRequestDto
  */
-final class RequestDto extends \Dmorenof\SdkRuntime\DTO
+final class RequestDto extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'assetId',

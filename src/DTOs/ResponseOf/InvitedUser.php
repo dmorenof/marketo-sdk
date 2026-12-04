@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\ResponseOf;
 /**
  * ResponseOfInvitedUser
  */
-final class InvitedUser extends \Dmorenof\SdkRuntime\DTO
+final class InvitedUser extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',
@@ -87,7 +87,7 @@ final class InvitedUser extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'emailAddress' => is_string($value) ? $this->emailAddress = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'expiresAt' => is_string($value) ? $this->expiresAt = $value : parent::assignMember($name, $value),
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),

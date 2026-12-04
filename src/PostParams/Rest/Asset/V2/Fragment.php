@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V2;
 
-final class Fragment extends \Dmorenof\SdkRuntime\DTO
+final class Fragment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'xAppType',

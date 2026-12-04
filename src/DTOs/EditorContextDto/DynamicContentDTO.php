@@ -4,6 +4,6 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\EditorContextDto;
 
-final class DynamicContentDTO extends \Dmorenof\SdkRuntime\DTO
+final class DynamicContentDTO extends \SDKGenerator\Runtime\DTO
 {
 }

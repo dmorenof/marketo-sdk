@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Smart;
 /**
  * JSON representation of smart list conditions
  */
-final class ListConditions extends \Dmorenof\SdkRuntime\DTO
+final class ListConditions extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'values',

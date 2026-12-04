@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\ResponseOf;
 /**
  * ResponseOfWorkspace
  */
-final class Workspace extends \Dmorenof\SdkRuntime\DTO
+final class Workspace extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currencyInfo',
@@ -82,7 +82,7 @@ final class Workspace extends \Dmorenof\SdkRuntime\DTO
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'currencyInfo' => is_string($value) ? $this->currencyInfo = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'globalViz' => is_int($value) ? $this->globalViz = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),

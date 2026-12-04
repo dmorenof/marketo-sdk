@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V1\Snippet\ById;
 
-final class ContentJson extends \Dmorenof\SdkRuntime\DTO
+final class ContentJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V2\Email\State;
 
-final class Transition extends \Dmorenof\SdkRuntime\DTO
+final class Transition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'xAppType',

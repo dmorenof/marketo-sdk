@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class Tags extends \Dmorenof\SdkRuntime\DTO
+final class Tags extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tagType',

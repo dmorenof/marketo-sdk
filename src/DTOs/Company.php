@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Company record. May include any additional 'fields' listed in the Describe Companies endpoint
  */
-final class Company extends \Dmorenof\SdkRuntime\DTO
+final class Company extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique name of the company record

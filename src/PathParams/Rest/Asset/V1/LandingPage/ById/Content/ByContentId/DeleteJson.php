@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\LandingPage\ById\Content\ByContentId;
 
-final class DeleteJson extends \Dmorenof\SdkRuntime\DTO
+final class DeleteJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contentId',

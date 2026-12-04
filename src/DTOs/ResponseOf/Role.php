@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\ResponseOf;
 /**
  * ResponseOfRole
  */
-final class Role extends \Dmorenof\SdkRuntime\DTO
+final class Role extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',
@@ -74,7 +74,7 @@ final class Role extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'isHidden' => is_bool($value) ? $this->isHidden = $value : parent::assignMember($name, $value),
             'isOnlyAllZones' => is_bool($value) ? $this->isOnlyAllZones = $value : parent::assignMember($name, $value),

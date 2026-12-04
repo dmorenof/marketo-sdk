@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class SubmitButtonRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubmitButtonRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'buttonPosition' => [

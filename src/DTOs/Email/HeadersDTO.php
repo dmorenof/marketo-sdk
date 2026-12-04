@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Email;
 /**
  * EmailHeadersDTO
  */
-final class HeadersDTO extends \Dmorenof\SdkRuntime\DTO
+final class HeadersDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'subject',

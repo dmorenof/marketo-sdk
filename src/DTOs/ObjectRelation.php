@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ObjectRelation extends \Dmorenof\SdkRuntime\DTO
+final class ObjectRelation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'field',

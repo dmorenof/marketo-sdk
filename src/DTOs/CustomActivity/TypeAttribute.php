@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\CustomActivity;
 
-final class TypeAttribute extends \Dmorenof\SdkRuntime\DTO
+final class TypeAttribute extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiName',

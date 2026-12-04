@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class TriggerCampaignRequest extends \Dmorenof\SdkRuntime\DTO
+final class TriggerCampaignRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',

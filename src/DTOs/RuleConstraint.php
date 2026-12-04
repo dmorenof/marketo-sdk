@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class RuleConstraint extends \Dmorenof\SdkRuntime\DTO
+final class RuleConstraint extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [

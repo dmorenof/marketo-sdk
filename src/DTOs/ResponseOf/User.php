@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\ResponseOf;
 /**
  * ResponseOfUser
  */
-final class User extends \Dmorenof\SdkRuntime\DTO
+final class User extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiOnly',
@@ -121,7 +121,7 @@ final class User extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'apiOnly' => is_bool($value) ? $this->apiOnly = $value : parent::assignMember($name, $value),
             'emailAddress' => is_string($value) ? $this->emailAddress = $value : parent::assignMember($name, $value),
-            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'errors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->errors = new \MarketoSDK\Collections\CustomActivity\ErrorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             'expiresAt' => is_string($value) ? $this->expiresAt = $value : parent::assignMember($name, $value),
             'failedDeviceCode' => is_int($value) ? $this->failedDeviceCode = $value : parent::assignMember($name, $value),
             'failedLogins' => is_int($value) ? $this->failedLogins = $value : parent::assignMember($name, $value),
@@ -132,7 +132,7 @@ final class User extends \Dmorenof\SdkRuntime\DTO
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'lockedReason' => is_string($value) ? $this->lockedReason = $value : parent::assignMember($name, $value),
             'optedIn' => is_bool($value) ? $this->optedIn = $value : parent::assignMember($name, $value),
-            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
+            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\ResponseOf\AllUsers\RoleWorkspacesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspace::class)) : parent::assignMember($name, $value),
             'userid' => is_string($value) ? $this->userid = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

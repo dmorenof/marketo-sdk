@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Activities;
 
-final class DeletedleadsJson extends \Dmorenof\SdkRuntime\DTO
+final class DeletedleadsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'nextPageToken',

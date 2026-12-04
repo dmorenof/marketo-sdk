@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\ContentWaveErrorDTO;
 /**
  * Location in the content the entry refers to (for script/validation errors).
  */
-final class ErrorPositionDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorPositionDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'column' => [

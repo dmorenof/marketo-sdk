@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\Folder;
 
-final class IdJson extends \Dmorenof\SdkRuntime\DTO
+final class IdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

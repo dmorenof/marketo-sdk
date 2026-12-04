@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\ProgramMember;
 
-final class Delete extends \Dmorenof\SdkRuntime\DTO
+final class Delete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'leadId',

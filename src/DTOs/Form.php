@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Form field data. May have any number of fields depending on the fields available in the form.
  */
-final class Form extends \Dmorenof\SdkRuntime\DTO
+final class Form extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'leadFormFields',

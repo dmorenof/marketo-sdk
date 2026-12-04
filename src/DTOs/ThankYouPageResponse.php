@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ThankYouPageResponse extends \Dmorenof\SdkRuntime\DTO
+final class ThankYouPageResponse extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [
@@ -27,7 +27,7 @@ final class ThankYouPageResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
+            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

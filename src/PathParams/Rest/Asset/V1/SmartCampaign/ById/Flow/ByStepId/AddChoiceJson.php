@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId;
 
-final class AddChoiceJson extends \Dmorenof\SdkRuntime\DTO
+final class AddChoiceJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\UsedBy;
 /**
  * UsedByItemDTO
  */
-final class ItemDTO extends \Dmorenof\SdkRuntime\DTO
+final class ItemDTO extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\AppDataDTO $appData;
     public string $channel;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Form;
 
-final class KnownVisitorDTO extends \Dmorenof\SdkRuntime\DTO
+final class KnownVisitorDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $template;
     public string $type;

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Lead;
 /**
  * Activity record containing information on a data value change
  */
-final class ChangeField extends \Dmorenof\SdkRuntime\DTO
+final class ChangeField extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Programs\ByProgramId;
 
-final class MembersJson extends \Dmorenof\SdkRuntime\DTO
+final class MembersJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filterType',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Export;
 
-final class ProgramMemberFilter extends \Dmorenof\SdkRuntime\DTO
+final class ProgramMemberFilter extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'programId' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ProgramResponse extends \Dmorenof\SdkRuntime\DTO
+final class ProgramResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'channel',
@@ -93,7 +93,7 @@ final class ProgramResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'channel' => is_string($value) ? $this->channel = $value : parent::assignMember($name, $value),
-            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\ProgramResponse\CostsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Costs::class)) : parent::assignMember($name, $value),
+            'costs' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->costs = new \MarketoSDK\Collections\ProgramResponse\CostsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Costs::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'endDate' => is_string($value) ? $this->endDate = $value : parent::assignMember($name, $value),
@@ -104,7 +104,7 @@ final class ProgramResponse extends \Dmorenof\SdkRuntime\DTO
             'sfdcName' => is_string($value) ? $this->sfdcName = $value : parent::assignMember($name, $value),
             'startDate' => is_string($value) ? $this->startDate = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\ProgramResponse\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\ProgramResponse\TagsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Tags::class)) : parent::assignMember($name, $value),
+            'tags' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->tags = new \MarketoSDK\Collections\ProgramResponse\TagsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Tags::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = \MarketoSDK\Enums\ProgramResponse\TypeEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Program member record. Always contains lead id, but may have any number of other fields, depending on the fields available in the target instance.
  */
-final class ProgramMember extends \Dmorenof\SdkRuntime\DTO
+final class ProgramMember extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'acquiredBy',

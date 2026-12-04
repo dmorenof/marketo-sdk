@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1;
 
-final class CustomobjectsJson extends \Dmorenof\SdkRuntime\DTO
+final class CustomobjectsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

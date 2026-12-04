@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections\ResponseOf\AllUsers;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\MarketoSDK\DTOs\User\RoleWorkspace> */
-final class RoleWorkspacesCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\MarketoSDK\DTOs\User\RoleWorkspace> */
+final class RoleWorkspacesCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \MarketoSDK\DTOs\User\RoleWorkspace::class;
 }

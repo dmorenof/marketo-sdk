@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\DynamicContent;
 
-final class ContentIdJson extends \Dmorenof\SdkRuntime\DTO
+final class ContentIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contentId',

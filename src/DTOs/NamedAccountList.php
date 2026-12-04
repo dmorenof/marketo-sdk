@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class NamedAccountList extends \Dmorenof\SdkRuntime\DTO
+final class NamedAccountList extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'marketoGUID',
@@ -64,7 +64,7 @@ final class NamedAccountList extends \Dmorenof\SdkRuntime\DTO
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'marketoGUID' => is_string($value) ? $this->marketoGUID = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
+            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
             'seq' => is_int($value) ? $this->seq = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\NamedAccountList\StatusEnum::from($value) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),

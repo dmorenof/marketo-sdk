@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs\Update\EmailTemplate;
  *
  * Request body for updating an email template.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\DataDTO $data;
     public string $description;

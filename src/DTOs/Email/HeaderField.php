@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Email;
 
-final class HeaderField extends \Dmorenof\SdkRuntime\DTO
+final class HeaderField extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

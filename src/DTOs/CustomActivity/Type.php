@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\CustomActivity;
 
-final class Type extends \Dmorenof\SdkRuntime\DTO
+final class Type extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [
@@ -66,7 +66,7 @@ final class Type extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'apiName' => is_string($value) ? $this->apiName = $value : parent::assignMember($name, $value),
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\CustomActivity\Type\AttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\CustomActivity\TypeAttribute::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\CustomActivity\Type\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CustomActivity\TypeAttribute::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'filterName' => is_string($value) ? $this->filterName = $value : parent::assignMember($name, $value),

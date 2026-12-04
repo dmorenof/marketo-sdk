@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Activities;
 
-final class LeadchangesJson extends \Dmorenof\SdkRuntime\DTO
+final class LeadchangesJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fields',

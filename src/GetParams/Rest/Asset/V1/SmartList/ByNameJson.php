@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\SmartList;
 
-final class ByNameJson extends \Dmorenof\SdkRuntime\DTO
+final class ByNameJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

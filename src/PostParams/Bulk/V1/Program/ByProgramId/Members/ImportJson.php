@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Bulk\V1\Program\ByProgramId\Members;
 
-final class ImportJson extends \Dmorenof\SdkRuntime\DTO
+final class ImportJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'format',

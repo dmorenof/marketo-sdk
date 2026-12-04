@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content\ByModuleId;
 
-final class AddJson extends \Dmorenof\SdkRuntime\DTO
+final class AddJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

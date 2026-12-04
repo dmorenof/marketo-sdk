@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class Activity extends \Dmorenof\SdkRuntime\DTO
+final class Activity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'activityDate',
@@ -73,7 +73,7 @@ final class Activity extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'activityDate' => is_string($value) ? $this->activityDate = $value : parent::assignMember($name, $value),
             'activityTypeId' => is_int($value) ? $this->activityTypeId = $value : parent::assignMember($name, $value),
-            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\Activity\AttributesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Attribute::class)) : parent::assignMember($name, $value),
+            'attributes' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->attributes = new \MarketoSDK\Collections\Activity\AttributesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Attribute::class)) : parent::assignMember($name, $value),
             'campaignId' => is_int($value) ? $this->campaignId = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'leadId' => is_int($value) ? $this->leadId = $value : parent::assignMember($name, $value),

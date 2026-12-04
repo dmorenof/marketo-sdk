@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DeleteParams\Rest\V1\Lists\ByListId;
 
-final class LeadsJson extends \Dmorenof\SdkRuntime\DTO
+final class LeadsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

@@ -7,6 +7,6 @@ namespace MarketoSDK\DTOs\Email\Content\Response;
 /**
  * Contents of the section
  */
-final class ValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class ValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

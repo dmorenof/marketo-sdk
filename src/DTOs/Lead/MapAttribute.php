@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Lead;
 
-final class MapAttribute extends \Dmorenof\SdkRuntime\DTO
+final class MapAttribute extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

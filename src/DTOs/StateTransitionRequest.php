@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * StateTransitionRequest
  */
-final class StateTransitionRequest extends \Dmorenof\SdkRuntime\DTO
+final class StateTransitionRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'action',

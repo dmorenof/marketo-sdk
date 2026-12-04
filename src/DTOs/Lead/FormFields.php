@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Lead;
 /**
  * Form fields. Always contains email, but may have any number of other fields depending on the fields available in the form.
  */
-final class FormFields extends \Dmorenof\SdkRuntime\DTO
+final class FormFields extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

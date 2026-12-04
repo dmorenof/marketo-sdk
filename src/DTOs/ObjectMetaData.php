@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ObjectMetaData extends \Dmorenof\SdkRuntime\DTO
+final class ObjectMetaData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiName',
@@ -84,10 +84,10 @@ final class ObjectMetaData extends \Dmorenof\SdkRuntime\DTO
             'dedupeFields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->dedupeFields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'displayName' => is_string($value) ? $this->displayName = $value : parent::assignMember($name, $value),
-            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\ObjectMetaData\FieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectField::class)) : parent::assignMember($name, $value),
+            'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fields = new \MarketoSDK\Collections\ObjectMetaData\FieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectField::class)) : parent::assignMember($name, $value),
             'idField' => is_string($value) ? $this->idField = $value : parent::assignMember($name, $value),
             'pluralName' => is_string($value) ? $this->pluralName = $value : parent::assignMember($name, $value),
-            'relationships' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->relationships = new \MarketoSDK\Collections\ObjectMetaData\RelationshipsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectRelation::class)) : parent::assignMember($name, $value),
+            'relationships' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->relationships = new \MarketoSDK\Collections\ObjectMetaData\RelationshipsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ObjectRelation::class)) : parent::assignMember($name, $value),
             'state' => is_string($value) ? $this->state = \MarketoSDK\Enums\ObjectMetaData\StateEnum::from($value) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'version' => is_string($value) ? $this->version = \MarketoSDK\Enums\ObjectMetaData\VersionEnum::from($value) : parent::assignMember($name, $value),

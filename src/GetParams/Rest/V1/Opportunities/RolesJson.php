@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Opportunities;
 
-final class RolesJson extends \Dmorenof\SdkRuntime\DTO
+final class RolesJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'filterType',

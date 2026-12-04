@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * FragmentNewResponse
  */
-final class FragmentNewResponse extends \Dmorenof\SdkRuntime\DTO
+final class FragmentNewResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $requestId;
     public \MarketoSDK\Collections\FragmentNewResponse\ResultCollection $result;

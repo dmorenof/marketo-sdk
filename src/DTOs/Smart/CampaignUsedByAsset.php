@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Smart;
 
-final class CampaignUsedByAsset extends \Dmorenof\SdkRuntime\DTO
+final class CampaignUsedByAsset extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

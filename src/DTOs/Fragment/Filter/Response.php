@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Fragment\Filter;
 /**
  * FragmentFilterResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public string $requestId;
     public \MarketoSDK\DTOs\Fragment\FilterResult $result;

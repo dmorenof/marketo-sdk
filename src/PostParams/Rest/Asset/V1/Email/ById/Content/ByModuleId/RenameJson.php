@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V1\Email\ById\Content\ByModuleId;
 
-final class RenameJson extends \Dmorenof\SdkRuntime\DTO
+final class RenameJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

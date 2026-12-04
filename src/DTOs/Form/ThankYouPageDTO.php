@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Form;
 
-final class ThankYouPageDTO extends \Dmorenof\SdkRuntime\DTO
+final class ThankYouPageDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'default' => 'default_',

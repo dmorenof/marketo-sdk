@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Bulk\V1;
 
-final class LeadsJson extends \Dmorenof\SdkRuntime\DTO
+final class LeadsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'format',

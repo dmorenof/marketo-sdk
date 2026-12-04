@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\LandingPage\ById;
 
-final class FullContentJson extends \Dmorenof\SdkRuntime\DTO
+final class FullContentJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

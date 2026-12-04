@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V2\Fragment;
 
-final class ById extends \Dmorenof\SdkRuntime\DTO
+final class ById extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'xAppType',

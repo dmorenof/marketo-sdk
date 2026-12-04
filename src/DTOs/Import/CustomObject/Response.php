@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Import\CustomObject;
 /**
  * Response containing import status information
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'batchId',

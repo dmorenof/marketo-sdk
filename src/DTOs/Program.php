@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class Program extends \Dmorenof\SdkRuntime\DTO
+final class Program extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'acquiredBy',

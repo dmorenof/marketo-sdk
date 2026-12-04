@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Bulk\V1\Activities\Export\ByExportId;
 
-final class FileJson extends \Dmorenof\SdkRuntime\DTO
+final class FileJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

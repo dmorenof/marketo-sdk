@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * TextDataDTO
  */
-final class TextDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class TextDataDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $body;
     public bool $syncFromHtml;

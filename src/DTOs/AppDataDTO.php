@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * AppDataDTO
  */
-final class AppDataDTO extends \Dmorenof\SdkRuntime\DTO
+final class AppDataDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $editorType;
     public string $folderId;

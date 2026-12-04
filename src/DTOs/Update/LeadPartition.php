@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Update;
 
-final class LeadPartition extends \Dmorenof\SdkRuntime\DTO
+final class LeadPartition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

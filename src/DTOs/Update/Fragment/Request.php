@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs\Update\Fragment;
  *
  * Request body for updating a fragment.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\DataDTO $data;
     public string $description;
