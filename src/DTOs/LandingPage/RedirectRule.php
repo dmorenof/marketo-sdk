@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\LandingPage;
 
-final class RedirectRule extends \Dmorenof\SdkRuntime\DTO
+final class RedirectRule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

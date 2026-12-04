@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Record of a Marketo Smart Campaign
  */
-final class Campaign extends \Dmorenof\SdkRuntime\DTO
+final class Campaign extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

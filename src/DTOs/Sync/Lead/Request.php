@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Sync\Lead;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',
@@ -37,7 +37,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\Sync\Lead\Request\ActionEnum::from($value) : parent::assignMember($name, $value),
             'asyncProcessing' => is_bool($value) ? $this->asyncProcessing = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\ResponseOf\Lead\ResultCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Lead::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\ResponseOf\Lead\ResultCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Lead::class)) : parent::assignMember($name, $value),
             'lookupField' => is_string($value) ? $this->lookupField = $value : parent::assignMember($name, $value),
             'partitionName' => is_string($value) ? $this->partitionName = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

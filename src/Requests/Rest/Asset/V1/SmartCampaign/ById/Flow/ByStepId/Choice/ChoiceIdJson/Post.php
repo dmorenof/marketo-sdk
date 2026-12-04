@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Requests\Rest\Asset\V1\SmartCampaign\ById\Flow\ByStepId\Choice\ChoiceIdJson;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     /**
      * JSON object mapping attribute ids to values, for example {"101":"1 day"}. Each key is the activityTypeAttribId of a flow step choice attribute

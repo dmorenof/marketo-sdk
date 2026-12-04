@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs;
  *
  * An entry in the errors array. The type field marks it as info, warning, or error — there is no separate warnings array; warnings appear here with type "warning".
  */
-final class ContentWaveErrorDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContentWaveErrorDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $code;
     public string $dynamicMessage;

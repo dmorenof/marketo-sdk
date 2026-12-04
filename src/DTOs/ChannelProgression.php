@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ChannelProgression extends \Dmorenof\SdkRuntime\DTO
+final class ChannelProgression extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'step' => [

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Delete\SalesPerson;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',
@@ -23,7 +23,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'deleteBy' => is_string($value) ? $this->deleteBy = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\SalesPerson\Request\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\SalesPerson::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\SalesPerson\Request\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\SalesPerson::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

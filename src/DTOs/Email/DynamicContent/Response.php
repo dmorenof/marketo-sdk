@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Email\DynamicContent;
 
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [
@@ -53,7 +53,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'content' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->content = new \MarketoSDK\Collections\Email\DynamicContent\Response\ContentCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Email\DynamicContentItem::class)) : parent::assignMember($name, $value),
+            'content' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->content = new \MarketoSDK\Collections\Email\DynamicContent\Response\ContentCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Email\DynamicContentItem::class)) : parent::assignMember($name, $value),
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'segmentation' => is_int($value) ? $this->segmentation = $value : parent::assignMember($name, $value),

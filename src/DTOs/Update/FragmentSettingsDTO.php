@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Update;
 /**
  * UpdateFragmentSettingsDTO
  */
-final class FragmentSettingsDTO extends \Dmorenof\SdkRuntime\DTO
+final class FragmentSettingsDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $fragmentSubType;
     public string $fragmentType;

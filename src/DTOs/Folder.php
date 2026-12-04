@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * JSON representation of a folder
  */
-final class Folder extends \Dmorenof\SdkRuntime\DTO
+final class Folder extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

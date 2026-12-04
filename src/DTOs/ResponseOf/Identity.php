@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\ResponseOf;
 
-final class Identity extends \Dmorenof\SdkRuntime\DTO
+final class Identity extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'access_token',

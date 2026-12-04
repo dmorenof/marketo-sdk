@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs;
  *
  * Audit information for the asset.
  */
-final class ContentMetadataDTO extends \Dmorenof\SdkRuntime\DTO
+final class ContentMetadataDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $createdAt;
     public string $createdBy;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class UsageData extends \Dmorenof\SdkRuntime\DTO
+final class UsageData extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'date',
@@ -41,7 +41,7 @@ final class UsageData extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'date' => is_string($value) ? $this->date = $value : parent::assignMember($name, $value),
             'total' => is_int($value) ? $this->total = $value : parent::assignMember($name, $value),
-            'users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->users = new \MarketoSDK\Collections\UsageData\UsersCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\User\Count::class)) : parent::assignMember($name, $value),
+            'users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->users = new \MarketoSDK\Collections\UsageData\UsersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\Count::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

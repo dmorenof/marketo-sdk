@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\File;
 
-final class Range extends \Dmorenof\SdkRuntime\DTO
+final class Range extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: int64

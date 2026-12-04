@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Record describe how to schedule the campaign
  */
-final class ScheduleCampaignRequest extends \Dmorenof\SdkRuntime\DTO
+final class ScheduleCampaignRequest extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\DTOs\ScheduleCampaignData $input;
 

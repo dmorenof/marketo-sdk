@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Email;
 
-final class DynamicContentItem extends \Dmorenof\SdkRuntime\DTO
+final class DynamicContentItem extends \SDKGenerator\Runtime\DTO
 {
     public string $content;
     public string $id;

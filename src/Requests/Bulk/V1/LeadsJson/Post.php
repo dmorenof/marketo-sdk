@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Requests\Bulk\V1\LeadsJson;
 
-final class Post extends \Dmorenof\SdkRuntime\DTO
+final class Post extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'file',

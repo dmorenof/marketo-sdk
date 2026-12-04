@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs\Create\EmailTemplateV2;
  *
  * Request body for creating an email template. appData must include at least one of: folderId or workspaceId.
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'appData',

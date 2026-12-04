@@ -9,7 +9,7 @@ namespace MarketoSDK\DTOs\Email;
  *
  * Location and program context of the email. Program fields are only present when the email lives under a program.
  */
-final class AppDataResponseDTO extends \Dmorenof\SdkRuntime\DTO
+final class AppDataResponseDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $editorType;
     public string $folderId;

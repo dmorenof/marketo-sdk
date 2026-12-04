@@ -7,6 +7,6 @@ namespace MarketoSDK\DTOs\LandingPage\Variable\Response;
 /**
  * Value of the variable
  */
-final class ValueDTO extends \Dmorenof\SdkRuntime\DTO
+final class ValueDTO extends \SDKGenerator\Runtime\DTO
 {
 }

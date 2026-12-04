@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class SubmitFormRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubmitFormRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'formId',
@@ -49,7 +49,7 @@ final class SubmitFormRequest extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'formId' => is_int($value) ? $this->formId = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\SubmitFormRequest\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Form::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\SubmitFormRequest\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form::class)) : parent::assignMember($name, $value),
             'programId' => is_int($value) ? $this->programId = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

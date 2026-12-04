@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Smart;
 
-final class CampaignResponseWithFlow extends \Dmorenof\SdkRuntime\DTO
+final class CampaignResponseWithFlow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

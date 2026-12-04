@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * ThumbnailDTO
  */
-final class ThumbnailDTO extends \Dmorenof\SdkRuntime\DTO
+final class ThumbnailDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Thumbnail image, typically a base64-encoded data URI.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class CustomObject extends \Dmorenof\SdkRuntime\DTO
+final class CustomObject extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'marketoGUID',
@@ -40,7 +40,7 @@ final class CustomObject extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'marketoGUID' => is_string($value) ? $this->marketoGUID = $value : parent::assignMember($name, $value),
-            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
+            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
             'seq' => is_int($value) ? $this->seq = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

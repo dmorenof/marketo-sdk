@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Update\UserAttributes;
 /**
  * UpdateUserAttributesRequest
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'emailAddress' => [

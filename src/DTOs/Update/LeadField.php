@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Update;
 /**
  * Lead field record for update
  */
-final class LeadField extends \Dmorenof\SdkRuntime\DTO
+final class LeadField extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Description of the field

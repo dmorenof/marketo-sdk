@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Sync\NamedAccountList;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',
@@ -28,7 +28,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'action' => is_string($value) ? $this->action = \MarketoSDK\Enums\Sync\NamedAccountList\Request\ActionEnum::from($value) : parent::assignMember($name, $value),
             'dedupeBy' => is_string($value) ? $this->dedupeBy = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\NamedAccountList\Request\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\NamedAccountList::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\NamedAccountList\Request\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\NamedAccountList::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

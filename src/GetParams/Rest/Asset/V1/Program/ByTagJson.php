@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\Program;
 
-final class ByTagJson extends \Dmorenof\SdkRuntime\DTO
+final class ByTagJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'tagType',

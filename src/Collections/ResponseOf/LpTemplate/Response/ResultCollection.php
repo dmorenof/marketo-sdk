@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace MarketoSDK\Collections\ResponseOf\LpTemplate\Response;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\MarketoSDK\DTOs\Lp\Template\Response> */
-final class ResultCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\MarketoSDK\DTOs\Lp\Template\Response> */
+final class ResultCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \MarketoSDK\DTOs\Lp\Template\Response::class;
 }

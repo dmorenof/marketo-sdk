@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ChannelResponse extends \Dmorenof\SdkRuntime\DTO
+final class ChannelResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'applicableProgramType',
@@ -60,7 +60,7 @@ final class ChannelResponse extends \Dmorenof\SdkRuntime\DTO
             'createdAt' => is_string($value) ? $this->createdAt = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'progressionStatuses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->progressionStatuses = new \MarketoSDK\Collections\ChannelResponse\ProgressionStatusesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\ChannelProgression::class)) : parent::assignMember($name, $value),
+            'progressionStatuses' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->progressionStatuses = new \MarketoSDK\Collections\ChannelResponse\ProgressionStatusesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\ChannelProgression::class)) : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

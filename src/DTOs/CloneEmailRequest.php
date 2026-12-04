@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class CloneEmailRequest extends \Dmorenof\SdkRuntime\DTO
+final class CloneEmailRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'folder',

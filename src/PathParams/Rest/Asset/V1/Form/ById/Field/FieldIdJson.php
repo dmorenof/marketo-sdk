@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Form\ById\Field;
 
-final class FieldIdJson extends \Dmorenof\SdkRuntime\DTO
+final class FieldIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fieldId',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Form\ByFormId\Field\ByFieldId;
 
-final class VisibilityJson extends \Dmorenof\SdkRuntime\DTO
+final class VisibilityJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fieldId',

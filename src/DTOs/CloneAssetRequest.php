@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * CloneAssetRequest
  */
-final class CloneAssetRequest extends \Dmorenof\SdkRuntime\DTO
+final class CloneAssetRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'assetId',

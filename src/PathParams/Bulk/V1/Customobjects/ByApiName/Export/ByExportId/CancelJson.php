@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Export\ByExportId;
 
-final class CancelJson extends \Dmorenof\SdkRuntime\DTO
+final class CancelJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiName',

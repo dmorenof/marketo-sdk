@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * PageDetailsDTO
  */
-class PageDetailsDTO extends \Dmorenof\SdkRuntime\DTO
+class PageDetailsDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'currentPage' => [

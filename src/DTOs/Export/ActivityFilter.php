@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Export;
 
-final class ActivityFilter extends \Dmorenof\SdkRuntime\DTO
+final class ActivityFilter extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

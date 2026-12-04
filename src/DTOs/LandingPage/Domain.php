@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\LandingPage;
 
-final class Domain extends \Dmorenof\SdkRuntime\DTO
+final class Domain extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'hostname',

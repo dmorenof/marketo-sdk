@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * InviteUserRequest
  */
-final class InviteUserRequest extends \Dmorenof\SdkRuntime\DTO
+final class InviteUserRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'emailAddress',
@@ -68,7 +68,7 @@ final class InviteUserRequest extends \Dmorenof\SdkRuntime\DTO
             'firstName' => is_string($value) ? $this->firstName = $value : parent::assignMember($name, $value),
             'lastName' => is_string($value) ? $this->lastName = $value : parent::assignMember($name, $value),
             'reason' => is_string($value) ? $this->reason = $value : parent::assignMember($name, $value),
-            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\Add\Roles\Request\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspaceId::class)) : parent::assignMember($name, $value),
+            'userRoleWorkspaces' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->userRoleWorkspaces = new \MarketoSDK\Collections\Add\Roles\Request\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\User\RoleWorkspaceId::class)) : parent::assignMember($name, $value),
             'userid' => is_string($value) ? $this->userid = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

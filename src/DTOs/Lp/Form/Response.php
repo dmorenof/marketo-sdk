@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Lp\Form;
 
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'buttonLabel',
@@ -137,7 +137,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'progressiveProfiling' => is_bool($value) ? $this->progressiveProfiling = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\Lp\Form\Response\StatusEnum::from($value) : parent::assignMember($name, $value),
-            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
+            'thankYouList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thankYouList = new \MarketoSDK\Collections\Lp\Form\Response\YouListCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Form\ThankYouPageDTO::class)) : parent::assignMember($name, $value),
             'theme' => is_string($value) ? $this->theme = $value : parent::assignMember($name, $value),
             'updatedAt' => is_string($value) ? $this->updatedAt = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

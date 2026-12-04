@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\Email\ById\Content;
 
-final class HtmlIdJson extends \Dmorenof\SdkRuntime\DTO
+final class HtmlIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'htmlId',

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Lead;
 /**
  * Lead field record
  */
-final class Field extends \Dmorenof\SdkRuntime\DTO
+final class Field extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dataType',

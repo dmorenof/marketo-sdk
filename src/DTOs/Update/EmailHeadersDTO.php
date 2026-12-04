@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Update;
 /**
  * UpdateEmailHeadersDTO
  */
-final class EmailHeadersDTO extends \Dmorenof\SdkRuntime\DTO
+final class EmailHeadersDTO extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\Collections\StringCollection $ccEmails;
     public string $fromEmail;

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * JSON representation of 'from' redirect landing page rule
  */
-final class RedirectFrom extends \Dmorenof\SdkRuntime\DTO
+final class RedirectFrom extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'type',

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Email;
 /**
  * EmailTemplateContentDTO
  */
-class TemplateContentDTO extends \Dmorenof\SdkRuntime\DTO
+class TemplateContentDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'version' => [
@@ -42,7 +42,7 @@ class TemplateContentDTO extends \Dmorenof\SdkRuntime\DTO
         match ($name) {
             'appData' => $value instanceof \stdClass ? $this->appData = new \MarketoSDK\DTOs\AppDataDTO($value) : parent::assignMember($name, $value),
             'appType' => is_string($value) ? $this->appType = $value : parent::assignMember($name, $value),
-            'associatedStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associatedStates = new \MarketoSDK\Collections\Email\ContentDTO\AssociatedStatesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\AssociatedStateDTO::class)) : parent::assignMember($name, $value),
+            'associatedStates' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->associatedStates = new \MarketoSDK\Collections\Email\ContentDTO\AssociatedStatesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\AssociatedStateDTO::class)) : parent::assignMember($name, $value),
             'description' => is_string($value) ? $this->description = $value : parent::assignMember($name, $value),
             'externalId' => is_string($value) ? $this->externalId = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),

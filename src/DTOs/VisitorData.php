@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Page visit related data. Used to populate additional activity fields for filtering and triggering.
  */
-final class VisitorData extends \Dmorenof\SdkRuntime\DTO
+final class VisitorData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Client IP address. IPv4 format. Used to populate inferred fields on upserted lead record.

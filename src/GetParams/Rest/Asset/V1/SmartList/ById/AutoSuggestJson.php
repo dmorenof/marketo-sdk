@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\SmartList\ById;
 
-final class AutoSuggestJson extends \Dmorenof\SdkRuntime\DTO
+final class AutoSuggestJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'optionTypeId',

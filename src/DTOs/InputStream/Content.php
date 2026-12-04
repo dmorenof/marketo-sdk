@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\InputStream;
 
-final class Content extends \Dmorenof\SdkRuntime\DTO
+final class Content extends \SDKGenerator\Runtime\DTO
 {
     public string $contentType;
     public \MarketoSDK\DTOs\InputStream $inputStream;

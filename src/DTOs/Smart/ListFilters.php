@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Smart;
 /**
  * JSON representation of smart list filters
  */
-final class ListFilters extends \Dmorenof\SdkRuntime\DTO
+final class ListFilters extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
@@ -66,7 +66,7 @@ final class ListFilters extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \MarketoSDK\Collections\Smart\ListFilters\ConditionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Smart\ListConditions::class)) : parent::assignMember($name, $value),
+            'conditions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->conditions = new \MarketoSDK\Collections\Smart\ListFilters\ConditionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Smart\ListConditions::class)) : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
             'operator' => is_string($value) ? $this->operator = $value : parent::assignMember($name, $value),

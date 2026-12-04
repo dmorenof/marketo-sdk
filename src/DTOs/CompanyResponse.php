@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Company record. May include any additional fields listed in the corresponding describe method
  */
-final class CompanyResponse extends \Dmorenof\SdkRuntime\DTO
+final class CompanyResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',
@@ -48,7 +48,7 @@ final class CompanyResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
+            'reasons' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reasons = new \MarketoSDK\Collections\ChangeLeadProgramStatusOutputData\ReasonsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Reason::class)) : parent::assignMember($name, $value),
             'seq' => is_int($value) ? $this->seq = $value : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \MarketoSDK\Enums\CompanyResponse\StatusEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

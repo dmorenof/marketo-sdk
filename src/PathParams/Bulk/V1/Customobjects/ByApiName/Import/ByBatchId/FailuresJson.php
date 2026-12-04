@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Bulk\V1\Customobjects\ByApiName\Import\ByBatchId;
 
-final class FailuresJson extends \Dmorenof\SdkRuntime\DTO
+final class FailuresJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiName',

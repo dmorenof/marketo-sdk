@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PathParams\Rest\Asset\V1\SmartList\ById\Rule\ByRuleId;
 
-final class DeleteJson extends \Dmorenof\SdkRuntime\DTO
+final class DeleteJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

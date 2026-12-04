@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class LookupCustomObjectRequest extends \Dmorenof\SdkRuntime\DTO
+final class LookupCustomObjectRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'input',
@@ -49,7 +49,7 @@ final class LookupCustomObjectRequest extends \Dmorenof\SdkRuntime\DTO
             'batchSize' => is_int($value) ? $this->batchSize = $value : parent::assignMember($name, $value),
             'fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->fields = new \MarketoSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
             'filterType' => is_string($value) ? $this->filterType = $value : parent::assignMember($name, $value),
-            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\CustomObject\Request\InputCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\CustomObject::class)) : parent::assignMember($name, $value),
+            'input' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->input = new \MarketoSDK\Collections\Delete\CustomObject\Request\InputCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\CustomObject::class)) : parent::assignMember($name, $value),
             'nextPageToken' => is_string($value) ? $this->nextPageToken = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

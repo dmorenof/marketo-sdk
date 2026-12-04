@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Lead;
 
-final class Attribute2Fields extends \Dmorenof\SdkRuntime\DTO
+final class Attribute2Fields extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'crmManaged',

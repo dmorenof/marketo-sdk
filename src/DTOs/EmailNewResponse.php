@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * EmailNewResponse
  */
-final class EmailNewResponse extends \Dmorenof\SdkRuntime\DTO
+final class EmailNewResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $requestId;
     public \MarketoSDK\Collections\EmailNewResponse\ResultCollection $result;

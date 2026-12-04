@@ -4,6 +4,6 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class ObservableOfInputStreamRangeContent extends \Dmorenof\SdkRuntime\DTO
+final class ObservableOfInputStreamRangeContent extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\V1\Leads\ByLeadId;
 
-final class MergeJson extends \Dmorenof\SdkRuntime\DTO
+final class MergeJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

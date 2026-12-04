@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Smart;
 
-final class ListResponseWithRules extends \Dmorenof\SdkRuntime\DTO
+final class ListResponseWithRules extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'createdAt',

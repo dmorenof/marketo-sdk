@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Bulk;
 /**
  * BulkUsedByItemDTO
  */
-final class UsedByItemDTO extends \Dmorenof\SdkRuntime\DTO
+final class UsedByItemDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'count' => [

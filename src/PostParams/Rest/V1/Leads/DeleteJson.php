@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\V1\Leads;
 
-final class DeleteJson extends \Dmorenof\SdkRuntime\DTO
+final class DeleteJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

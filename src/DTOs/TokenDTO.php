@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class TokenDTO extends \Dmorenof\SdkRuntime\DTO
+final class TokenDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $computedUrl;
     public string $name;

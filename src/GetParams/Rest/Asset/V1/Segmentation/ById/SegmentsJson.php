@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\Asset\V1\Segmentation\ById;
 
-final class SegmentsJson extends \Dmorenof\SdkRuntime\DTO
+final class SegmentsJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V1\LandingPage\ById\Variable;
 
-final class VariableIdJson extends \Dmorenof\SdkRuntime\DTO
+final class VariableIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'value',

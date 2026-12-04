@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class JsonNode extends \Dmorenof\SdkRuntime\DTO
+final class JsonNode extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'array' => 'array_',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class FolderContentResponse extends \Dmorenof\SdkRuntime\DTO
+final class FolderContentResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: int64

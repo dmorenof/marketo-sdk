@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs;
 
-final class PickListDTO extends \Dmorenof\SdkRuntime\DTO
+final class PickListDTO extends \SDKGenerator\Runtime\DTO
 {
     public bool $isDefault;
     public string $label;

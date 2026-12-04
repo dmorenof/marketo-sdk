@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\GetParams\Rest\V1\Lead;
 
-final class LeadIdJson extends \Dmorenof\SdkRuntime\DTO
+final class LeadIdJson extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Form\FieldVisibility;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ruleType',
@@ -24,7 +24,7 @@ final class Request extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'ruleType' => is_string($value) ? $this->ruleType = \MarketoSDK\Enums\Form\FieldVisibility\Request\RuleTypeEnum::from($value) : parent::assignMember($name, $value),
-            'rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rules = new \MarketoSDK\Collections\Form\FieldVisibility\Request\RulesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\VisibilityRuleRequest::class)) : parent::assignMember($name, $value),
+            'rules' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->rules = new \MarketoSDK\Collections\Form\FieldVisibility\Request\RulesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\VisibilityRuleRequest::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

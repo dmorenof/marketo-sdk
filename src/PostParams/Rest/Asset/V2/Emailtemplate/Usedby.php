@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\PostParams\Rest\Asset\V2\Emailtemplate;
 
-final class Usedby extends \Dmorenof\SdkRuntime\DTO
+final class Usedby extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'xAppType',

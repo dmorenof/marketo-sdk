@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs\Lead;
 /**
  * Lead field update status
  */
-final class FieldStatus extends \Dmorenof\SdkRuntime\DTO
+final class FieldStatus extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Name-Value pair
  */
-final class Attribute extends \Dmorenof\SdkRuntime\DTO
+final class Attribute extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

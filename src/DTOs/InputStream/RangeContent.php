@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\InputStream;
 
-final class RangeContent extends \Dmorenof\SdkRuntime\DTO
+final class RangeContent extends \SDKGenerator\Runtime\DTO
 {
     public string $contentType;
     public \MarketoSDK\DTOs\File\Range $fileRange;

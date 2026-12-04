@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Update;
 
-final class FieldPosition extends \Dmorenof\SdkRuntime\DTO
+final class FieldPosition extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'columnNumber',
@@ -54,7 +54,7 @@ final class FieldPosition extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'columnNumber' => is_int($value) ? $this->columnNumber = $value : parent::assignMember($name, $value),
-            'fieldList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fieldList = new \MarketoSDK\Collections\ReArrangeRequest\PositionsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MarketoSDK\DTOs\Update\FieldPosition::class)) : parent::assignMember($name, $value),
+            'fieldList' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->fieldList = new \MarketoSDK\Collections\ReArrangeRequest\PositionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MarketoSDK\DTOs\Update\FieldPosition::class)) : parent::assignMember($name, $value),
             'fieldName' => is_string($value) ? $this->fieldName = $value : parent::assignMember($name, $value),
             'rowNumber' => is_int($value) ? $this->rowNumber = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

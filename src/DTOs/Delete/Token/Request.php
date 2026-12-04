@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\Delete\Token;
 
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public \MarketoSDK\Enums\Delete\Token\Request\FolderTypeEnum $folderType;
     public string $name;

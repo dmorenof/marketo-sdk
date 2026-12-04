@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MarketoSDK\DTOs\User;
 
-final class RoleWorkspaceId extends \Dmorenof\SdkRuntime\DTO
+final class RoleWorkspaceId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'accessRoleId',

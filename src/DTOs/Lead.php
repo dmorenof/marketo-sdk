@@ -7,7 +7,7 @@ namespace MarketoSDK\DTOs;
 /**
  * Lead record. Always contains id, but may have any number of other fields, depending on the fields available in the target instance.
  */
-final class Lead extends \Dmorenof\SdkRuntime\DTO
+final class Lead extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'id' => [
